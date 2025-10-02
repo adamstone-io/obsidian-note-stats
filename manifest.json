@@ -1,0 +1,10 @@
+{
+  "id": "note-stats-tracker",
+  "name": "Note Stats Tracker",
+  "version": "1.0.0",
+  "minAppVersion": "1.8.0",
+  "description": "Tracks the open count and access dates for each note.",
+  "author": "Adam Stone",
+  "authorUrl": "adamstone.io@protonmail.com",
+  "isDesktopOnly": false
+}
